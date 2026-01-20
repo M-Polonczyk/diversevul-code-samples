@@ -1,0 +1,1 @@
+MkvWriter::MkvWriter(FILE* fp) : file_(fp), writer_owns_file_(false) {}

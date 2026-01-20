@@ -1,0 +1,1 @@
+bool Downstream::get_chunked_request() const { return chunked_request_; }

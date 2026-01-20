@@ -1,0 +1,1 @@
+  const std::string& versionInfo() const { return version_info_; }

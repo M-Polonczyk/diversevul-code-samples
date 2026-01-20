@@ -1,0 +1,1 @@
+  uint64_t chroma_siting_vert() const { return chroma_siting_vert_; }

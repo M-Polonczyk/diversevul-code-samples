@@ -1,0 +1,1 @@
+  virtual void onSettingsForTest(const nghttp2_settings&) {}

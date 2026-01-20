@@ -1,0 +1,1 @@
+  void addBytesSent(uint64_t bytes_sent) override { bytes_sent_ += bytes_sent; }

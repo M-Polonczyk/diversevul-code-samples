@@ -1,0 +1,1 @@
+  void setTraceReason(Tracing::Reason reason) override { trace_reason_ = reason; }

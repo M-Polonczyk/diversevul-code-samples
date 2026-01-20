@@ -1,0 +1,1 @@
+  const Http::RequestTrailerMapPtr& trailers() { return trailers_; }

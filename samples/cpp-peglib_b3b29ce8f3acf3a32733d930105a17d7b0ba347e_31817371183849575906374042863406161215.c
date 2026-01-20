@@ -1,0 +1,1 @@
+  void visit(Reference & ) override { is_reference = true; }

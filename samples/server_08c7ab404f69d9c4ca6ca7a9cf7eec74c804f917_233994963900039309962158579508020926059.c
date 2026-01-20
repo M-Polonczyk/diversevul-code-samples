@@ -1,0 +1,1 @@
+  virtual uint32 pack_length_in_rec() const { return pack_length(); }

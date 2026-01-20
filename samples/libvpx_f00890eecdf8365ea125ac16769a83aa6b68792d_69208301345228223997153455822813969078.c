@@ -1,0 +1,1 @@
+  void set_bit_depth(uint64_t bit_depth) { bit_depth_ = bit_depth; }

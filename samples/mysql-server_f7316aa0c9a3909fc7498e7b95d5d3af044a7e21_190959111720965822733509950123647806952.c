@@ -1,0 +1,1 @@
+  void keep_array() { save_array= 1; }

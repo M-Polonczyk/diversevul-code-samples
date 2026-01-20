@@ -1,0 +1,1 @@
+  void setRecordTtl(const std::chrono::seconds& ttl) { record_ttl_ = ttl; }

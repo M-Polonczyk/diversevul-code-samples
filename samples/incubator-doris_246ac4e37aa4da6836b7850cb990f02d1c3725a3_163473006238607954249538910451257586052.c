@@ -1,0 +1,1 @@
+    doris::FunctionContextImpl* impl() { return _impl; }

@@ -1,0 +1,1 @@
+  void setUpstreamConnectionId(uint64_t id) override { upstream_connection_id_ = id; }

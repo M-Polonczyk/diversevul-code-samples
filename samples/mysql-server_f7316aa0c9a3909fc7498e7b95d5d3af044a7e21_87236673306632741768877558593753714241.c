@@ -1,0 +1,1 @@
+  Item_null_result() : Item_null(), result_field(0) {}

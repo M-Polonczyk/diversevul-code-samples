@@ -1,0 +1,1 @@
+  CHARSET_INFO *sort_charset(void) const { return &my_charset_bin; }

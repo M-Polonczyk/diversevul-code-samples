@@ -1,0 +1,1 @@
+  virtual bool can_rollback_data() { return 0; }

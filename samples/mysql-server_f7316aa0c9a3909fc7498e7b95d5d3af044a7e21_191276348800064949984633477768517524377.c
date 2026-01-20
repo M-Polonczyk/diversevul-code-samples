@@ -1,0 +1,1 @@
+  virtual bool intro_version(uchar *int_arg) { return 0; }

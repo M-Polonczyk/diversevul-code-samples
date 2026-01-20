@@ -1,0 +1,1 @@
+  virtual String *val_nodeset(String*) { return 0; }

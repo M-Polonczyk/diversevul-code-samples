@@ -1,0 +1,1 @@
+    StringVal() : len(0), ptr(nullptr) {}

@@ -1,0 +1,3 @@
+  DocumentChecker::~DocumentChecker() 
+  {
+  }

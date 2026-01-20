@@ -1,0 +1,1 @@
+  bool supportsUdpGso() const override { return false; }

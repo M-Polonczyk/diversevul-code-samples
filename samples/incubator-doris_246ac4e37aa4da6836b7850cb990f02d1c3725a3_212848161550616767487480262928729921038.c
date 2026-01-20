@@ -1,0 +1,1 @@
+    bool operator!=(const FloatVal& other) const { return !(*this == other); }

@@ -1,0 +1,1 @@
+  virtual bool null_inside() { return 0; }

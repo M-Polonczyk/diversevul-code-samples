@@ -1,0 +1,1 @@
+Init::Manager& ListenerImpl::initManager() { return *dynamic_init_manager_; }

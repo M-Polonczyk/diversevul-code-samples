@@ -1,0 +1,1 @@
+void CodecClient::close() { connection_->close(Network::ConnectionCloseType::NoFlush); }

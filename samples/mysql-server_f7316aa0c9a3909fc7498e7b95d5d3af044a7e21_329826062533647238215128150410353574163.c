@@ -1,0 +1,1 @@
+  enum Item_result result_type() const { return STRING_RESULT; }

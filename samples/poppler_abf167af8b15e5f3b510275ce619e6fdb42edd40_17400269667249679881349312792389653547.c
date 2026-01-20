@@ -1,0 +1,1 @@
+  virtual void updateLineCap(GfxState *state) { }

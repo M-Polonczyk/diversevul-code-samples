@@ -1,0 +1,1 @@
+    ConfigProtoVector getConfigProtos() const override { return {}; }
